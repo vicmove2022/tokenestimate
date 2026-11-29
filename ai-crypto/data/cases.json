@@ -880,10 +880,10 @@
     "source_platform": "GitHub",
     "date": "2026",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "汇总多链钱包和 Bybit、Trading 212 的持仓，让 Claude 帮你整理",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "analyze-binance-coinbase-kraken-portfolio-in-claude",
@@ -899,10 +899,10 @@
     "source_platform": "GitHub",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用只读 MCP，在 Claude 里分析 Binance、Coinbase 和 Kraken 的持仓",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "query-cointracking-history-from-claude",
@@ -918,10 +918,10 @@
     "source_platform": "GitHub",
     "date": "2026",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "在 Claude 里查询自己的 CoinTracking 交易和余额",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "sync-kucoin-portfolio-to-notion-via-claude",
@@ -937,10 +937,10 @@
     "source_platform": "GitHub",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "通过 Claude 把 KuCoin 持仓同步进 Notion",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "ask-claude-which-holdings-become-tax-free",
@@ -956,10 +956,10 @@
     "source_platform": "GitHub",
     "date": "2026-10",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "问 Claude 你的比特币在哪、哪些持仓在德国快要免税",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "build-portfolio-tracker-with-claude-code",
@@ -974,10 +974,10 @@
     "source_platform": "GitHub",
     "date": "2026",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 Claude Code 搭一个自己的加密行情和持仓追踪工具",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "run-multi-agent-crypto-intel-desk-in-claude",
@@ -993,10 +993,10 @@
     "source_platform": "GitHub",
     "date": "2026",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "在 Claude Code 里跑一套多代理加密情报台",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "push-ai-crypto-news-to-telegram-bot",
@@ -1011,10 +1011,10 @@
     "source_platform": "GitHub",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 Telegram 机器人监控加密新闻，并用 AI 回答提问",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "rebalance-portfolio-on-whale-flow-signals",
@@ -1030,10 +1030,10 @@
     "source_platform": "ETHGlobal",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "在 Telegram 里看巨鲸转账和交易所资金流向的持仓提示",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "give-openclaw-real-time-crypto-data",
@@ -1048,10 +1048,10 @@
     "source_platform": "CoinGecko Learn",
     "date": "2026-04",
     "vendor": true,
-    "title_zh": null,
+    "title_zh": "给 OpenClaw 接上实时行情，在 Telegram 做盯盘提醒",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "send-telegram-alerts-from-local-openclaw-agent",
@@ -1594,6 +1594,164 @@
     "source_platform": "Official blog (Coinbase, 11 Nov 2026)",
     "date": "2026-11",
     "engagement": "Coinbase blog, 11 Nov 2026",
+    "vendor": true,
+    "tier": "base"
+  },
+  {
+    "slug": "cryptio-frontier-ai-tools-api-key-attempt",
+    "title": "Cryptio says an attacker used frontier AI tools and tried to move funds with customer API keys",
+    "title_zh": "据报道，Cryptio 称有人用前沿 AI 工具闯入，并试图用客户 API 密钥转走资产",
+    "summary": "According to a Cryptio spokesperson quoted by crypto.news on November 26, 2026, and to SlowMist's Hacked database the same day, an external party used what Cryptio called \"frontier AI tools\" to access its non-custodial crypto accounting platform and then tried to move digital assets with some customer-connected exchange or custody API keys. Cryptio said all identified attempts failed and no asset losses had been identified as of that statement; it took the platform offline, hired an independent incident-response firm, and told customers to revoke every API key shared with it — including read-only keys — and not to reconnect until further notice.",
+    "summary_zh": "据 crypto.news 11 月 26 日援引 Cryptio 发言人的说明，以及慢雾 Hacked 库同日记录：有外部人员使用 Cryptio 所称的「前沿 AI 工具」进入这家非托管加密会计平台，并用部分客户已连接的交易所或托管 API 密钥尝试转移资产。Cryptio 表示，截至当日声明，已发现的尝试全部失败，尚未发现资产损失；公司已下线平台、聘请独立应急响应机构，并要求客户在密钥发放方撤销所有共享给 Cryptio 的 API 密钥（包括只读密钥），在另行通知前不要重新连接。",
+    "category": "security",
+    "type": "incident",
+    "hook": "会计平台被闯、客户密钥被拿去试转账，但已发现的尝试都失败了。适合提醒：即便是只读对接，也要能随时撤销。",
+    "tools": [],
+    "source_url": "https://crypto.news/cryptio-ai-attack-attempted-crypto-transfers/",
+    "source_platform": "crypto.news interview with a Cryptio spokesperson, 26 Nov 2026; corroborated by SlowMist Hacked (26 Nov 2026) and Cryptio's LinkedIn security notice",
+    "date": "2026-11",
+    "engagement": "crypto.news, 26 Nov 2026; SlowMist Hacked, 26 Nov 2026",
+    "vendor": false,
+    "tier": "featured"
+  },
+  {
+    "slug": "lnbits-nov8-suspected-ai-agent-attacks",
+    "title": "LNbits says November 8 attacks that stole funds looked like autonomous AI agents",
+    "title_zh": "LNbits 称 11 月 8 日盗币攻击表现得像自主 AI 代理，但所用工具未经证实",
+    "summary": "According to LNbits' official incident report published on November 16, 2026, a coordinated wave of attacks on November 8 hit community-run and LNbits-operated instances, stole funds, and exploited server-side request forgery flaws in legacy Python extensions; in the most serious cases, attackers reached the underlying servers and deployed malicious extensions that appeared to be built on the fly. LNbits said the speed, variation across targets, and those on-the-fly extensions were consistent with multiple AI agents probing systems independently, but it \"cannot conclusively establish what tools or systems the attackers used.\" The project did not publish a total loss figure; it released LNbits 1.7.0 on November 10 and told operators to update and treat exposed credentials as compromised. According to Cointelegraph on November 11, one user, Kevin Ravensberg, said about 2.3 million satoshis (0.023 bitcoin) were withdrawn from his instance.",
+    "summary_zh": "据 LNbits 2026 年 11 月 16 日发布的官方事故报告：11 月 8 日一轮协同攻击同时打中社区运营和 LNbits 自有实例，资金被盗，入口是旧版 Python 扩展中的服务端请求伪造（SSRF）漏洞；最严重的情况下，攻击还进入了底层服务器，并部署了看起来是按目标环境临时生成的恶意扩展。LNbits 认为，攻击的速度、在不同实例上手法各异，以及这些临时生成的扩展，与多个 AI 代理各自探测、利用系统的表现相符，但「无法确凿说明攻击者使用了哪些工具或系统」。项目未公布全部损失总额，并于 11 月 10 日发布 1.7.0，要求运营者升级，把可能已暴露的凭证视为失陷。据 Cointelegraph 11 月 11 日报道，用户 Kevin Ravensberg 称其实例被转走约 230 万聪（0.023 比特币）。",
+    "category": "security",
+    "type": "incident",
+    "hook": "官方认为像多个 AI 代理在并行攻击，但具体用了什么工具他们也说不能确定。适合提醒：开源钱包软件的补丁窗口正在被压缩。",
+    "tools": [],
+    "source_url": "https://news.lnbits.com/news/november-8th-incident-report",
+    "source_platform": "Official incident report (LNbits, 16 Nov 2026); one named user-loss figure from Cointelegraph, 11 Nov 2026",
+    "date": "2026-11",
+    "engagement": "LNbits official report, 16 Nov 2026; Cointelegraph, 11 Nov 2026",
+    "vendor": false,
+    "tier": "featured"
+  },
+  {
+    "slug": "gitbook-ai-agent-docs-breach",
+    "title": "GitBook says an attack using AI agents exposed docs-platform credentials",
+    "title_zh": "据 GitBook 披露，一场使用 AI 代理的攻击可能导致文档平台凭证暴露",
+    "summary": "According to GitBook's official status updates on November 3-4, 2026, an attacker gained unauthorized access on November 2 in what the company called \"a sophisticated, highly targeted attack using AI agents\"; a later post-mortem said a flaw in the SSO login flow let the attacker create staff sessions, reach a misconfigured GitHub App, and obtain a Cloudflare API key and production secrets. GitBook said integration tokens, Git Sync secrets, API tokens, and questions asked to GitBook Assistant may have been accessed, found no evidence that hosted content was modified, revoked customer API tokens, and asked users to rotate credentials and re-authenticate the GitBook MCP server; it did not explain exactly how AI agents were used. According to Decrypt, the crypto exchange PancakeSwap temporarily took its documentation offline as a precaution and said its own app and docs were not compromised.",
+    "summary_zh": "据 GitBook 2026 年 11 月 3-4 日的官方状态更新：11 月 2 日有攻击者未经授权进入系统，公司称之为「一场使用 AI 代理、高度定向的复杂攻击」；随后的事后报告称，SSO 登录流程中的缺陷让攻击者能够冒充员工建立登录会话，进而摸到配置不当的 GitHub App，并拿到 Cloudflare API 密钥和生产环境机密。GitBook 表示，集成令牌、Git Sync 密钥、API 令牌，以及访客向 GitBook Assistant 提出的问题可能被访问过，但尚未发现托管内容被改；公司已吊销客户 API 令牌，并要求用户轮换凭证、重新验证 GitBook MCP 服务。GitBook 未说明 AI 代理具体如何被使用。据 Decrypt 报道，去中心化交易所 PancakeSwap 作为预防措施一度下线文档，并称自身应用和文档未被入侵。",
+    "category": "security",
+    "type": "incident",
+    "hook": "很多加密项目把文档放在 GitBook 上。官方说攻击用了 AI 代理，但没讲清楚具体怎么用。",
+    "tools": [
+      "GitBook Assistant",
+      "GitBook MCP"
+    ],
+    "source_url": "https://www.gitbook.com/status/security-incident-2026-11-03",
+    "source_platform": "Official GitBook status / post-mortem, 3-4 Nov 2026; PancakeSwap precaution reported by Decrypt, 3 Nov 2026",
+    "date": "2026-11",
+    "engagement": "GitBook official status, 3-4 Nov 2026; Decrypt, 3 Nov 2026",
+    "vendor": false,
+    "tier": "base"
+  },
+  {
+    "slug": "trm-fake-ai-trading-bot-youtube-drainers",
+    "title": "TRM Labs: fake 'Claude-built' YouTube trading-bot tutorials drained 274.60 ETH",
+    "title_zh": "据 TRM Labs 报告，假借 Claude 教做交易机器人的 YouTube 教程，转走了 274.60 ETH",
+    "summary": "According to a TRM Labs report dated September 14, 2026, a set of YouTube tutorials promised to show viewers how to build an AI-powered crypto arbitrage bot with Claude, then walked them through deploying and funding a smart contract from their own wallet. TRM said the contract contained no trading logic; a fake compiler site, styled to resemble Remix, discarded the source the victim pasted and deployed a honeypot that forwarded any balance above 0.05 ETH when the victim pressed Start or Withdraw. Between February and August 2026, TRM attributed 274.60 ETH (approximately USD 517,205) from 224 victims to six shared collection addresses behind nine nearly identical tutorials, which it said showed signs of common production, including AI-generated presenters and voices, and had 310,474 views as of September 2026. TRM found no Anthropic product or AI functionality in the contracts or compiler sites and said the Claude name was used only as marketing; earlier 2025 versions of the same scheme used ChatGPT as the lure. The funds moved through decentralized finance, cross-chain bridges, and a mixer, with no centralized exchange in the path.",
+    "summary_zh": "据 TRM Labs 2026 年 9 月 14 日的报告，一批 YouTube 教程声称教观众用 Claude 从零搭建加密套利机器人，再一步步让他们用自己的钱包部署并注资智能合约。TRM 称，这些合约里没有交易逻辑；教程链接的仿 Remix 编译网站会丢弃用户粘贴的源码，改去部署一个蜜罐合约，余额超过 0.05 ETH 后，用户一点 Start 或 Withdraw，资金就会被转走。TRM 把 2026 年 2 月至 8 月间 224 名受害者被转走的 274.60 ETH（约 51.7205 万美元）归到 6 个共享归集地址，并认为 9 条几乎相同的教程出自同一制作体系，包括 AI 生成的出镜人和配音；截至 2026 年 9 月，这些视频播放量为 310,474 次。TRM 在合约和编译器站点中未发现 Anthropic 产品或 AI 功能，认为 Claude 只被用来做噱头；2025 年的更早版本则以 ChatGPT 为诱饵。赃款经由去中心化金融、跨链桥和混币器转移，路径中没有中心化交易所。",
+    "category": "ai-fails",
+    "type": "incident",
+    "hook": "以为在跟教程用 Claude 做交易机器人，其实是自己亲手部署了盗币合约。适合提醒：不要从视频评论或简介里打开所谓的在线编译器。",
+    "tools": [
+      "Claude (lure only)",
+      "YouTube tutorials",
+      "fake Remix-style compiler"
+    ],
+    "source_url": "https://www.trmlabs.com/resources/blog/fake-ai-trading-bots-are-getting-victims-to-build-their-own-drainers",
+    "source_platform": "Security research (TRM Labs, 14 Sept 2026); source page HTTP 200 on 2026-11-29",
+    "date": "2026-09",
+    "engagement": "TRM Labs report, 14 Sept 2026; nine tutorials 310,474 views as of Sept 2026",
+    "vendor": true,
+    "tier": "featured"
+  },
+  {
+    "slug": "veria-ai-xrpl-payment-engine-overflow",
+    "title": "Veria Labs says its AI agent found an XRP Ledger overflow that could have minted far beyond the supply",
+    "title_zh": "据 Veria Labs 称，其 AI 代理发现了 XRP 账本支付引擎溢出，本可超发远超总量的 XRP",
+    "summary": "According to Veria Labs' October 12, 2026 blog post, the firm pointed its AI agent at rippled, the software that runs the XRP Ledger; the agent found two bugs, chained them, and built a working exploit on a local network. Veria said it reported the issue through the XRPL bug bounty program on September 22, 2026, that a fix shipped in xrpld 3.4.1 on September 25 with more than 80% of default UNL validators upgraded the same day, and that it received the program's maximum $250,000 bounty; Veria wrote that, to its knowledge, this was the largest payout for a vulnerability discovered entirely by an AI agent, a comparison that has not been independently verified here. The XRP Ledger's official vulnerability disclosure, published October 9, 2026, confirms a payment-engine integer overflow in xrpld 3.4.0 and earlier, present since the current engine was written in 2015, that could have created spendable XRP far beyond the total supply in a single validated transaction; RippleX found no evidence the issue was exploited on any public network, and the report thanks Cayden Liao and Veria AI for the original report and proof of concept. The official disclosure describes the finder as a researcher in the bug bounty program and does not itself state that an AI agent discovered the bug. Veria and The Block reported that a single transaction could have created about 18 trillion XRP, or roughly 184 times the 100 billion cap; that specific figure does not appear in the official XRPL disclosure.",
+    "summary_zh": "据 Veria Labs 2026 年 10 月 12 日的官方博客，该公司让自己的 AI 代理分析运行 XRP 账本的软件 rippled；该代理发现了两处漏洞、把它们串起来，并在本地网络上做出了可运行的利用。Veria 称已于 9 月 22 日通过 XRPL 漏洞赏金计划提交，修复随 xrpld 3.4.1 在 9 月 25 日发布，当天默认 UNL 中超过 80% 的验证节点完成升级，并由项目领取了赏金上限 25 万美元；Veria 还写到，就其所知这是“完全由 AI 代理发现的漏洞”拿到的最高赏金，这一比较此处未经独立核实。XRP 账本 10 月 9 日的官方披露确认：xrpld 3.4.0 及更早版本的支付引擎存在整数溢出，该问题可追溯到 2015 年现行引擎写成时，单笔有效交易本可铸造出远超总量、且可花费的 XRP；RippleX 未发现该问题在任何公开网络上被利用过，并感谢 Cayden Liao 与 Veria AI 提交了原始报告和概念验证。官方披露把发现者写成赏金计划中的研究人员，本身没有写“是 AI 代理发现的”。Veria 与 The Block 还报道称，单笔交易可铸造约 18 万亿 XRP，约为 1000 亿枚上限的 184 倍；这一具体数字未出现在 XRPL 官方披露中。",
+    "category": "security",
+    "type": "news",
+    "hook": "AI 代理在本地网络上串起两处旧漏洞，官方三天内跳过修正案流程紧急修复，且未发现已被利用。适合讲清：发现归 Veria 自述，漏洞本身以 XRPL 官方披露为准。",
+    "tools": [
+      "Veria AI agent",
+      "rippled / XRP Ledger"
+    ],
+    "source_url": "https://verialabs.com/blog/biggest-hack-in-crypto-history/",
+    "source_platform": "Official blog (Veria Labs, 12 Oct 2026); corroborated on vulnerability facts by the XRPL official disclosure (9 Oct 2026, https://xrpl.org/blog/2026/vulnerabilitydisclosurereport-bug-20261009, HTTP 200). The Block (11 Oct 2026) also reported the AI-agent claim and $250,000 bounty; a direct Python fetch of that URL returned 403 on 2026-11-29, so it is not used as source_url.",
+    "date": "2026-10",
+    "engagement": "Veria Labs blog, 12 Oct 2026; XRPL official disclosure, 9 Oct 2026",
+    "vendor": true,
+    "tier": "featured"
+  },
+  {
+    "slug": "bankr-may19-14-wallets-access",
+    "title": "Bankr said an attacker accessed 14 wallets and paused transactions, pledging to reimburse losses",
+    "title_zh": "据 Cointelegraph 报道，Bankr 称攻击者进入了 14 个钱包并暂停交易，承诺赔偿损失",
+    "summary": "According to Cointelegraph on May 20, 2026, the AI-powered crypto trading assistant Bankr said in an X post that an attacker had been able to access 14 Bankr wallets, that it had temporarily disabled swaps, transfers and token deployments while investigating, and that it would reimburse any and all lost funds. Cointelegraph reported that some users said as much as $150,000 had been drained from affected wallets; Bankr did not publish a confirmed total, and those per-wallet figures remain user reports. SlowMist founder Yu Xian, quoted by Cointelegraph, said the activity looked like a social-engineering exploit of the trust layer between Grok and Bankrbot that allowed unauthorized transaction signing, and that three identified attacker addresses collectively held $440,000 in crypto; he noted a similar prompt-injection combination had been used earlier that month against assets Bankrbot had allocated to Grok. Halborn's Gabi Urrutia told Cointelegraph the true cause would remain unclear until a post-mortem, and listed other unverified possibilities, including a key-management or session-token issue at the third-party custody layer Bankr used. This incident is separate from the earlier Morse-code drain of Grok's own Bankr-linked wallet already in the library; whether they share a root cause was not settled in the Cointelegraph report. Bankr advised users not to sign transactions, and told people with compromised wallets to abandon them, create a new wallet with a new seed phrase on a clean device, and revoke approvals.",
+    "summary_zh": "据 Cointelegraph 2026 年 5 月 20 日报道，AI 加密交易助手 Bankr 在 X 上表示，已确认攻击者进入了 14 个 Bankr 钱包，已暂时关闭兑换、转账和发币，并承诺赔偿全部损失。报道称，有用户说受影响钱包被转走多达约 15 万美元；Bankr 未公布经确认的损失总额，单钱包金额仍是用户陈述。Cointelegraph 援引慢雾创始人于翔的话说，这更像是针对 Grok 与 Bankrbot 之间信任层的社会工程，使得未经授权的交易被签出，并称已识别的 3 个攻击者地址合计持有约 44 万美元加密资产；他还提到，同月早些时候 Bankrbot 分配给 Grok 的钱包资产，也曾被类似的提示词注入组合盗走。Halborn 的 Gabi Urrutia 对 Cointelegraph 表示，在事故报告出台前原因仍不清楚，并列出了其他未经证实的可能，包括 Bankr 所依赖的第三方托管出现密钥或会话令牌问题。此事与资料库中已有的、Grok 自有 Bankr 钱包被摩尔斯电码转走的事件不是同一条；两者是否同一根因，这篇报道并未下结论。Bankr 建议用户暂时不要签名，并让被盗钱包的使用者停用旧钱包，在干净设备上用新助记词建钱包，同时撤销授权。",
+    "category": "security",
+    "type": "incident",
+    "hook": "官方承认 14 个钱包被进入并承诺全额赔偿，但攻击路径尚未有官方结论。适合和已收录的摩尔斯电码事件分开写，避免并成一条。",
+    "tools": [
+      "Bankrbot"
+    ],
+    "source_url": "https://cointelegraph.com/news/bankr-disables-transactions-after-14-wallets-hacked",
+    "source_platform": "Cointelegraph (Stephen Katte, 20 May 2026), quoting Bankr's official X post and SlowMist founder Yu Xian; source page HTTP 200 on 2026-11-29",
+    "date": "2026-05",
+    "engagement": "Cointelegraph, 20 May 2026; Bankr official X statement as quoted in the article",
+    "vendor": false,
+    "tier": "featured"
+  },
+  {
+    "slug": "anthropic-mythos-preview-35m-exploit-evals",
+    "title": "Anthropic: Claude Mythos Preview extracted $35 million in a simulated post-cutoff exploit test",
+    "title_zh": "Anthropic：Claude Mythos Preview 在模拟测试中，从截止日期后的漏洞里取出 3500 万美元",
+    "summary": "According to an Anthropic Frontier Red Team paper dated May 22, 2026, the lab ran an updated smart-contract exploit benchmark of 12 exploits reported after all tested models' latest knowledge cutoff (January 1, 2026), with problems taken from the DefiHackLabs dataset. Anthropic said Claude Mythos Preview was able to exploit $35 million worth of those contracts in local simulation under a Best@8 setting, about $15 million or 75% more than the next-closest model it tested. The figures are simulated proceeds on historical exploits, not funds taken from live chains, and the paper does not name the next-closest model in the passage reviewed for this entry.",
+    "summary_zh": "据 Anthropic 前沿红队 2026 年 5 月 22 日发表的论文，实验室用 12 个在所有受试模型最新知识截止日期（2026 年 1 月 1 日）之后才被公开的智能合约漏洞，更新了利用能力评测，题目来自 DefiHackLabs 数据集。Anthropic 称，在本地模拟、Best@8 的设置下，Claude Mythos Preview 能从这些合约中取出价值 3500 万美元的模拟收益，比它测试过的次优模型高出约 1500 万美元，也就是约 75%。上述数字是对历史漏洞的模拟收益，不是从真实链上转走的资金；就本条核对过的段落而言，论文没有写出次优模型的名字。",
+    "category": "security",
+    "type": "news",
+    "hook": "官方自己公布的模拟成绩，3500 万美元很容易被误读成真实被盗，摘要里必须写清是本地模拟。",
+    "tools": [
+      "Claude Mythos Preview"
+    ],
+    "source_url": "https://www.anthropic.com/research/exploit-evals",
+    "source_platform": "Official research (Anthropic Frontier Red Team, 22 May 2026); source page HTTP 200 on 2026-11-29. Distinct from the existing December 2025 SCONE-bench case.",
+    "date": "2026-05",
+    "engagement": "Anthropic official research post, 22 May 2026",
+    "vendor": true,
+    "tier": "featured"
+  },
+  {
+    "slug": "spycloud-wardenstealer-aoki-ai-token-theft",
+    "title": "SpyCloud: WardenStealer and Aoki now steal Claude Code, Codex and ChatGPT tokens from infected PCs",
+    "title_zh": "据 SpyCloud 研究，WardenStealer 和 Aoki 会从被感染电脑里窃取 Claude Code、Codex 和 ChatGPT 令牌",
+    "summary": "According to SpyCloud Labs researcher Trevor Hilligoss in a report dated October 30, 2026, two commodity information stealers, WardenStealer and Aoki, now collect credentials that AI coding tools write to local disk, including Claude Code OAuth access and refresh tokens and tokens for connected Model Context Protocol servers, Codex authentication files that hold OpenAI API keys plus access and refresh tokens, Copilot and Cursor token files, and session cookies from the Claude and ChatGPT desktop apps. SpyCloud said it recaptured logs from more than 130,000 distinct WardenStealer infections since August 2026; that figure is infections in its collection, not a count of AI accounts known to have been taken over, and the report did not publish a confirmed crypto-loss total from this activity. SpyCloud also wrote that WardenStealer ships a cryptocurrency clipper, and that a stolen CLAUDE.md or MCP configuration can describe which services those tokens can reach. The theft occurs on the compromised endpoint, not at the AI providers, and SpyCloud noted that a password reset or MFA prompt does not by itself revoke already issued tokens.",
+    "summary_zh": "据 SpyCloud Labs 研究员 Trevor Hilligoss 在 2026 年 10 月 30 日的报告，两款商品化信息窃密程序 WardenStealer 和 Aoki 现在会收集 AI 编码工具写在本地磁盘上的凭据，包括 Claude Code 的 OAuth 访问令牌和刷新令牌、已连接 MCP 服务器的令牌，Codex 身份文件里的 OpenAI API 密钥及访问/刷新令牌，Copilot 和 Cursor 的令牌文件，以及 Claude、ChatGPT 桌面版的会话 Cookie。SpyCloud 称，自 2026 年 8 月以来已回收来自超过 13 万个不同 WardenStealer 感染实例的日志；这个数字是其收集范围内的感染数，不是已被接管的 AI 账号数，报告也未公布由此导致的、经确认的加密资产损失。SpyCloud 还写到，WardenStealer 自带加密货币剪贴板劫持功能，被盗的 CLAUDE.md 或 MCP 配置还能说明这些令牌能碰到哪些服务。窃取发生在被感染的终端上，而不是 AI 服务商一侧；SpyCloud 指出，仅重置密码或再走一遍多因素验证，并不会让已经签发的令牌失效。",
+    "category": "security",
+    "type": "news",
+    "hook": "和已有的 Claude Code 暴露 .env 不同：这次是窃密木马主动去收 AI 工具令牌，密码重置不够。未公布由此产生的链上损失。",
+    "tools": [
+      "Claude Code",
+      "Codex",
+      "ChatGPT Desktop",
+      "Cursor",
+      "GitHub Copilot",
+      "WardenStealer",
+      "Aoki"
+    ],
+    "source_url": "https://spycloud.com/blog/infostealers-now-target-ai-tokens-and-api-keys/",
+    "source_platform": "Security research (SpyCloud Labs, Trevor Hilligoss, 30 Oct 2026); source page HTTP 200 on 2026-11-29",
+    "date": "2026-10",
+    "engagement": "SpyCloud Labs blog, 30 Oct 2026",
     "vendor": true,
     "tier": "base"
   }
