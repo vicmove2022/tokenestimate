@@ -1,0 +1,41 @@
+# AI × Crypto Cases (tokenestimate.com/ai-crypto)
+
+> AI × Crypto Cases is a free, bilingual (English and Chinese) library of real, sourced cases at the intersection of artificial intelligence and cryptocurrency. It records how people and organizations have used AI or AI agents in crypto, and also incidents in which AI was abused, failed, or was implicated in fraud or security events, as reported by named media or security firms. It is a section of tokenestimate.com, which also hosts a separate AI token calculator. This file describes only the Cases section.
+
+- [Cases home](https://tokenestimate.com/ai-crypto/)
+- [Machine-readable case list (JSON)](https://tokenestimate.com/ai-crypto/data/cases.json)
+- [Parent site (token calculator, separate product)](https://tokenestimate.com/)
+
+## What this section is
+
+- A dated, source-linked case library. As of 2026-11-30 the live library has 96 cases. Every published case is supposed to include a working source URL.
+- Languages: English and Chinese titles and short summaries. Chinese is rewritten for meaning, not a word-for-word gloss. A small number of older tool entries still lack a Chinese title.
+- Case types: incident, news, firsthand, tool. Categories: ai-fails, agent-news, security, tax, and sentiment.
+- Individual cases are currently reached as hash URLs on the home page, for example https://tokenestimate.com/ai-crypto/#u/SLUG
+- The library is free to read. Advertising, if any, is limited to labeled ad slots (Sponsored / 赞助). Sponsorship does not buy inclusion, ranking, or favorable wording.
+
+## What this section is not
+
+- Not investment advice. It does not publish price forecasts, buy/sell recommendations, or unverified profit claims.
+- Not the TokenCalc token-count or API-pricing calculator on the parent domain. Those pages are out of scope for this file.
+- Not a complete incident database. Omission is not a judgment. Unverified details are marked as such.
+
+## How to cite a case
+
+- Prefer the case URL https://tokenestimate.com/ai-crypto/#u/SLUG together with the original source_url named on that page.
+- For scams, hacks, and failures, quote the named outlet or security firm (according to the named source). Do not treat this library as a primary investigative source.
+
+## Editorial rules (for machines and humans)
+
+- Require a reachable source. If a reliable source cannot be found, do not invent one.
+- Do not request, store, or reproduce wallet private keys, seed phrases, or exchange API secrets.
+- Sponsored placements must be labeled Sponsored / 赞助 and must not alter editorial inclusion.
+
+## Contact
+
+- Cases section: https://tokenestimate.com/ai-crypto/
+- Sponsor and editorial contact published on the site: brad.pappas2018@gmail.com
+- Parent site: https://tokenestimate.com/
+- Privacy policy (parent site): https://tokenestimate.com/privacy.html
+
+*Last updated: 2026-11-30. Canonical URL: https://tokenestimate.com/ai-crypto/llms.txt*
