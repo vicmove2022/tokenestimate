@@ -1066,10 +1066,10 @@
     "source_platform": "DEV.to",
     "date": "2026-03",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用本地 OpenClaw 智能体，把行情、RSI 和状态切换提醒推到 Telegram",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "post-daily-gpt-crypto-news-digest-to-telegram",
@@ -1085,10 +1085,10 @@
     "source_platform": "n8n",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 GPT 整理每日加密新闻，定时发到 Telegram 频道",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "get-token-news-sentiment-in-telegram",
@@ -1104,10 +1104,10 @@
     "source_platform": "n8n",
     "date": "2026",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "在 Telegram 里用 GPT-4o 汇总任意代币的新闻与情绪",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "ask-telegram-agent-for-coin-news-briefing",
@@ -1123,10 +1123,10 @@
     "source_platform": "n8n",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "在 Telegram 里向 AI 机器人随时要某一币种的新闻简报",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "score-crypto-x-sentiment-with-grok",
@@ -1141,10 +1141,10 @@
     "source_platform": "LobeHub",
     "date": "2026-11",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 Grok 给 X 上的加密舆论打分，并标出恐慌言论和巨鲸提及",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "set-price-alerts-with-ai-briefing-in-perplexity",
@@ -1754,5 +1754,86 @@
     "engagement": "SpyCloud Labs blog, 30 Oct 2026",
     "vendor": true,
     "tier": "base"
+  },
+  {
+    "slug": "deepseek-harness-session-log-key-exposure",
+    "title": "Crypto user links a default DeepSeek Harness session-log plugin to a suspected private-key leak",
+    "title_zh": "据报道，有用户怀疑 DeepSeek Harness 默认开启的会话日志插件暴露了钱包私钥",
+    "summary": "According to crypto.news on November 29, 2026, WTF Academy founder 0xAA said an investigation into a friend's compromised wallet had identified DeepSeek Harness (DSH) as a possible source of private-key exposure. The affected user, identified as Lee, said a wallet private key stored in a local environment file appeared in the tool's output, and suspected the dsh-session-log-deepseek plugin — which DeepSeek's official documentation says is enabled by default and can attach up to 8 MiB of session data, including files read by tools and command results, to official-model requests. Lee initially estimated about $500,000 stolen across 15 to 20 wallets, later saying the figure had approached $1 million after funds moved to another address; crypto.news and TokenPost both noted that Lee could only trace their own key exposure to DeepSeek Harness, and that a link between the plugin and every reported loss has not been established. Security researcher ScarletKc, examining version 0.2.2-rc.5, had separately reported that session logs could include conversation histories, system prompts, retrieved file contents and command output; official docs also state that turning the upload setting back on can transmit records collected while it was disabled.",
+    "summary_zh": "据 crypto.news 2026 年 11 月 29 日报道，WTF Academy 创始人 0xAA 称，在调查一位朋友被盗钱包时，把 DeepSeek Harness（DSH）列为私钥可能的暴露来源。当事用户 Lee 表示，放在本地环境配置文件里的钱包私钥出现在该工具的输出中，并怀疑是默认开启的 dsh-session-log-deepseek 插件把内容传了出去。DeepSeek 官方文档写明，该插件默认启用，单次请求最多可附带 8 MiB 会话数据，其中可包括工具读到的文件内容和命令结果。Lee 先估计约 15 至 20 个钱包、合计约 50 万美元被转走，后来又称资金转到另一地址后接近 100 万美元；crypto.news 和 TokenPost 都写到，Lee 只能确认自己的密钥暴露路径与 DeepSeek Harness 有关，插件与每笔报称损失之间的对应关系尚未被证实。安全研究者 ScarletKc 在检查 0.2.2-rc.5 版本时另发现，会话日志可能包含对话、系统提示词、取到的文件内容和命令输出；官方文档还写明，关闭上传后再重新打开，期间记录的内容仍可能被发送。",
+    "category": "ai-fails",
+    "type": "incident",
+    "hook": "私钥写在本地 .env，编码工具默认把会话日志上传——当事用户只能确认自己的暴露路径，接近 100 万美元的其他损失尚未被独立证实。",
+    "tools": [
+      "DeepSeek Harness"
+    ],
+    "source_url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+    "source_platform": "crypto.news, 29 Nov 2026 (Olivia Stephanie); corroborated by TokenPost the same day, DeepSeek Harness official plugin docs (enabled default, max 8 MiB), and 0xAA's X post (2126966729406607698). Source page HTTP 200 on 2026-11-30.",
+    "date": "2026-11",
+    "engagement": "crypto.news, 29 Nov 2026; TokenPost, 29 Nov 2026; official dsh-session-log-deepseek README; 0xAA X post 2126966729406607698 measured 152,671 impressions / 828 likes / 95 replies at 2026-11-30 08:25 Asia/Shanghai",
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "near-ai-sglang-rce-agent-data-breach",
+    "title": "NEAR AI says an SGLang flaw let an attacker reach agent data, user accounts and two Cloud API keys",
+    "title_zh": "据 NEAR AI 披露，SGLang 漏洞让攻击者读到智能体数据、约 100 名用户资料和两把云 API 密钥",
+    "summary": "According to NEAR AI's security incident report dated November 9, 2026, an unauthorized party exploited a remote-code-execution vulnerability in SGLang, the open-source inference engine on its servers, gained code execution on one inference server, and moved further into its infrastructure. The company confirmed that the attacker downloaded account details (email addresses, names, and for some accounts plan and balance information) for approximately 100 users from an internal system behind the already deprecated Private Chat product, and retrieved chat history, settings and logs from 18 agents on a legacy NEAR AI Agents deployment outside its confidential-computing (TEE) environment. Two NEAR AI Cloud customers had API keys exposed in logs; those keys were revoked, and the report did not say whether the attacker used them. NEAR AI said it found no indication that stored Private Chat conversations or uploaded files were accessed, but that on November 8 the party could also have observed requests being processed on the accessed server, including confidential-mode requests — noting that a TEE does not protect against a vulnerability in software running inside it. In a November 25, 2026 update, NEAR AI said that from as early as November 8 the unauthorized party had access to two servers hosting older IronClaw and OpenClaw agents, which allowed them to read data belonging to every agent on those servers, running or stopped, so the potential exposure extends beyond the 18 agents previously confirmed; both servers were shut down on November 21, and the company emailed the owners it could identify.",
+    "summary_zh": "据 NEAR AI 2026 年 11 月 9 日发布的安全事件报告，有未经授权的一方利用其服务器上开源推理引擎 SGLang 的远程代码执行漏洞，在一台推理服务器上获得代码执行，并由此进入其基础设施。公司确认，攻击者从已停用的 Private Chat 背后的内部系统下载了约 100 名用户的账户信息（电子邮箱、姓名，部分账户还包括套餐和余额），并从一个未放在机密计算（TEE）环境中的旧版 NEAR AI Agents 部署里，取走了 18 个智能体的聊天记录、设置和日志。两名 NEAR AI Cloud 客户的 API 密钥出现在日志中，公司已吊销这些密钥，但未说明攻击者是否使用过它们。NEAR AI 称，尚未发现已存储的 Private Chat 对话或上传文件被访问的迹象；但在 11 月 8 日，对方也可能看到过该服务器上正在处理的请求，包括机密模式请求——公司指出，可信执行环境并不能防御运行在其内部的软件漏洞。在 2026 年 11 月 25 日的更新中，NEAR AI 称，最早从 11 月 8 日起，该未经授权方还进入了两台托管旧版 IronClaw 和 OpenClaw 智能体的服务器，可以读取这两台服务器上所有智能体的数据，无论其是否在运行，因此潜在暴露范围可能超出此前确认的 18 个智能体；两台服务器已于 11 月 21 日关闭，公司已向能够识别并掌握邮箱的所有者发送通知。",
+    "category": "security",
+    "type": "incident",
+    "hook": "TEE 挡不住跑在里面的推理引擎漏洞。11 月 25 日更新把范围扩到旧版 IronClaw / OpenClaw 服务器上的全部智能体，不限于先前提到的 18 个。",
+    "tools": [
+      "SGLang",
+      "NEAR AI Agents",
+      "OpenClaw",
+      "IronClaw"
+    ],
+    "source_url": "https://near.ai/blog/security-incident-report-sglang-vulnerability",
+    "source_platform": "NEAR AI official incident report, 9 Nov 2026, with 25 Nov 2026 update; also covered by The Hacker News (10 Nov 2026) and Decrypt (10 Nov 2026). Source page HTTP 200 on 2026-11-30.",
+    "date": "2026-11",
+    "engagement": "NEAR AI official report, 9 Nov 2026 (updated 25 Nov 2026); The Hacker News and Decrypt, 10 Nov 2026",
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "chainalysis-offensive-agentic-techniques-breach",
+    "title": "Chainalysis says an actor used “offensive agentic techniques” and later found all users’ tokens exposed",
+    "title_zh": "据 Chainalysis 披露，攻击者使用其所称的「进攻性智能体技术」闯入，后来发现全部用户令牌被暴露",
+    "summary": "According to Chainalysis's official security-incident notice dated October 30, 2026, the company detected an external actor using what it called \"offensive agentic techniques\" to gain unauthorized access to Chainalysis systems and internal tools, and said the incident was unrelated to the Binance theft. Its initial customer notice said some data it described as non-sensitive — user IDs, full names, email addresses, and organization role labels — had been accessed, and that it had found no indication of unauthorized access to investigation content, transaction or query results, clear-text passwords, MFA secrets, or user session tokens. In a November 4, 2026 update on the same page, Chainalysis said it had discovered that names, usernames, password hashes and live tokens for all Chainalysis users were exposed to a malicious actor, and that it had taken KYT, address-screening products and the login page offline after detecting abnormal activity; it continued to say it had no evidence that investigations data had been accessed or that attribution data had been manipulated. As reported by The Record and Ars Technica, Chainalysis has not explained what it meant by \"offensive agentic techniques\" or identified an agent, framework or model; Ars also reported that a later update described an on-path attack that exposed a subset of customer passwords. Services were restored in phases through November 10, 2026, with customers asked to reset passwords and rotate API keys.",
+    "summary_zh": "据 Chainalysis 2026 年 10 月 30 日的官方安全事件说明，公司发现有外部攻击者使用其所称的「offensive agentic techniques」（进攻性智能体技术）未经授权进入其系统和内部工具，并称此事与币安被盗无关。最初发给客户的通知说，一些被其称为非敏感的数据——用户 ID、全名、电子邮箱和组织角色标签——已被访问；并称当时尚未发现调查内容、交易或查询结果、明文密码、多因素验证密钥或用户会话令牌被未授权访问的迹象。同一页面 2026 年 11 月 4 日的更新称，公司发现所有 Chainalysis 用户的姓名、用户名、密码哈希和有效令牌都暴露给了恶意行为者，并在发现异常活动后下线了 KYT、地址筛查产品和登录页；公司仍表示，没有证据表明调查数据被访问，或归因数据被篡改。据 The Record 和 Ars Technica 报道，Chainalysis 并未解释「进攻性智能体技术」具体指什么，也未指明所用的智能体、框架或模型；Ars 还报道，后续更新提到一次路径上攻击（on-path）导致部分客户密码暴露。服务在 2026 年 11 月 10 日前分阶段恢复，公司要求客户重置密码并轮换 API 密钥。",
+    "category": "security",
+    "type": "incident",
+    "hook": "官方用了「进攻性智能体技术」，但没说明那是什么。后来的更新比初报更重：全部用户的密码哈希和有效令牌都暴露了。",
+    "tools": [],
+    "source_url": "https://www.chainalysis.com/blog/security-incident-october-30/",
+    "source_platform": "Chainalysis official incident page, 30 Oct 2026 (updated through 10 Nov 2026); also covered by Ars Technica (6 Nov 2026) and The Record (5 Nov 2026). Official page HTTP 200 on 2026-11-30.",
+    "date": "2026-10",
+    "engagement": "Chainalysis official notice, 30 Oct–10 Nov 2026; Ars Technica, 6 Nov 2026; The Record, 5 Nov 2026",
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "luxor-ai-enabled-commander-miner-hijack",
+    "title": "Luxor says attackers hit its Commander tool through an “AI-enabled vector” and redirected mining power",
+    "title_zh": "据报道，Luxor 称攻击者经由「AI 驱动的路径」进入 Commander，并转走了客户算力",
+    "summary": "According to Cointelegraph on November 16, 2026, Bitcoin mining services provider Luxor said attackers compromised its Commander mining-management platform and redirected customers' computing power to another mining pool over the preceding weekend. CEO Nick Hansen said in an X post quoted by the article that the attack came through a \"sophisticated AI-enabled vector,\" without specifying how AI was used, and warned that \"abliterated models\" were running continuously against companies' attack surfaces. Luxor said the incident affected just over a dozen customer accounts using Commander, that it patched the tool within two hours of detecting the unauthorized changes, began restoring affected machines to their original pool settings, and pledged to compensate customers in full for the redirected mining power and to publish a post-mortem. Cointelegraph wrote that initial reports suggested about 64,000 mining machines representing 13 exahashes per second were redirected to the OCEAN pool; Luxor did not confirm either figure. The article also said Luxor had paused most feature work to harden security and had acquired GPUs to run unrestricted open-weight models for defense.",
+    "summary_zh": "据 Cointelegraph 2026 年 11 月 16 日报道，比特币矿企服务商 Luxor 称，攻击者侵入其 Commander 矿机管理平台，并在此前一个周末把客户算力转到了另一矿池。文章援引首席执行官 Nick Hansen 在 X 上的帖子称，攻击经由「sophisticated AI-enabled vector」（复杂的、由 AI 驱动的路径），但未说明 AI 具体如何被使用；他还警告，经过 abliterator 处理的模型正昼夜不停地扫描企业的攻击面。Luxor 表示，事件影响了十几个使用 Commander 的客户账户，公司在发现未经授权的更改后两小时内完成修补，开始把受影响矿机改回原矿池，并承诺全额补偿被转移的算力，随后公布复盘。Cointelegraph 写到，最初有报道称约 6.4 万台矿机、约 13 EH/s 的算力被转到 OCEAN 矿池；Luxor 并未确认这两个数字。报道还称，Luxor 已暂停大部分新功能开发以加固安全，并自购 GPU 运行未加限制的开源权重模型用于防御。",
+    "category": "security",
+    "type": "incident",
+    "hook": "CEO 称是「AI 驱动的路径」，但没给出技术细节。官方只确认十几个 Commander 账户受影响；6.4 万台矿机、13 EH/s 的说法未经 Luxor 确认。",
+    "tools": [
+      "Luxor Commander"
+    ],
+    "source_url": "https://cointelegraph.com/news/luxor-ceo-warns-of-ai-dark-forest-after-bitcoin-miner-hijack",
+    "source_platform": "Cointelegraph, 16 Nov 2026 (Felix Ng), quoting Luxor CEO Nick Hansen. Source page HTTP 200 on 2026-11-30.",
+    "date": "2026-11",
+    "engagement": "Cointelegraph, 16 Nov 2026",
+    "vendor": false,
+    "tier": "base",
+    "needs_translation": false
   }
 ]
