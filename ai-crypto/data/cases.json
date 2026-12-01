@@ -1159,10 +1159,10 @@
     "source_platform": "Perplexity changelog",
     "date": "2025-07",
     "vendor": true,
-    "title_zh": null,
+    "title_zh": "在 Perplexity Finance 设置价格提醒，触发后自动生成 AI 简报",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "score-crypto-twitter-authors-with-chatgpt",
@@ -1178,10 +1178,10 @@
     "source_platform": "GitHub",
     "date": "2023",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 ChatGPT 给指定加密推特账号的推文打情绪分",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "chart-bitcoin-tweet-sentiment-with-openai",
@@ -1196,10 +1196,10 @@
     "source_platform": "GitHub",
     "date": "2023",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 OpenAI 分析比特币推文情绪并绘成图表",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "detect-emotion-in-crypto-tweets",
@@ -1214,10 +1214,10 @@
     "source_platform": "Devpost",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 GPT 模型识别加密推文里的恐惧与兴奋",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "monitor-whales-and-liquidations-with-claude",
@@ -1233,10 +1233,10 @@
     "source_platform": "CoinLobster",
     "date": "2026",
     "vendor": true,
-    "title_zh": null,
+    "title_zh": "用 Claude 查询交易所与链上的巨鲸动向和爆仓",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "build-whale-gossip-agent-for-onchain-moves",
@@ -1833,6 +1833,67 @@
     "date": "2026-11",
     "engagement": "Cointelegraph, 16 Nov 2026",
     "vendor": false,
+    "tier": "base",
+    "needs_translation": false
+  },
+  {
+    "slug": "cloudsek-react2keys-crypto-key-theft",
+    "title": "CloudSEK: an AI-assisted React2Keys campaign stole 50,000+ credentials, including crypto exchange keys",
+    "title_zh": "据 CloudSEK 报道，AI 辅助的 React2Keys 行动窃取逾 5 万组凭证，含交易所密钥",
+    "summary": "According to CloudSEK's November 30, 2026 report, an automated campaign dubbed React2Keys exploited the React2Shell flaw (CVE-2025-55182) in Next.js Server Actions and harvested more than 50,000 credentials from over 19,000 victims worldwide, including cryptocurrency custody and exchange keys. The report says the operation was automated with AI assistance from target discovery through credential triage, that harvested crypto credentials were classified by whether funds could actually be moved, that the toolkit covered 11 exchanges, and that Binance keys were live-validated with signed account calls routed through Tor. CloudSEK also wrote that stolen Claude Code, Codex and other AI-provider keys were used to validate access and run inference. The firm did not publish a confirmed figure for funds stolen from those wallets or exchange accounts.",
+    "summary_zh": "据 CloudSEK 2026 年 11 月 30 日报告，名为 React2Keys 的自动化行动利用 Next.js Server Actions 中的 React2Shell 漏洞（CVE-2025-55182），从全球逾 1.9 万名受害者处窃取 5 万多组凭证，其中包括加密托管和交易所密钥。报告称，行动在目标发现到凭证分拣过程中使用了 AI 辅助自动化；攻击者会判断这些密钥能否实际动用资金，工具覆盖 11 家交易所，并通过 Tor 对币安密钥做了带签名的账户验证。报告还写到，被盗的 Claude Code、Codex 等 AI 服务密钥被用来做验证和推理。CloudSEK 未公布因此从钱包或交易所账户转走的资金数额。",
+    "category": "security",
+    "type": "incident",
+    "hook": "数字全部来自 CloudSEK 报告；未公布因交易所/托管密钥产生的链上损失。AI 角色是辅助自动化和利用被盗 AI 密钥做验证，不要写成「AI 自己黑了交易所」。可与已有的 SpyCloud 令牌窃取案区分：这次是漏洞利用后的大规模收割。",
+    "tools": [
+      "Claude Code",
+      "OpenAI Codex"
+    ],
+    "source_url": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft",
+    "source_platform": "CloudSEK",
+    "date": "2026-11",
+    "engagement": null,
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "anthropic-lattice-crypto-papers-bitcoin-unaffected",
+    "title": "CIRG: Anthropic's lattice-crypto result is galactic in cost and does not break current NIST PQC; researchers say Bitcoin is unaffected",
+    "title_zh": "CIRG：Anthropic 格密码结果成本「星系级」，未攻破现行后量子标准；研究人士称比特币不受影响",
+    "summary": "On November 30, 2026, Anthropic posted lattice-cryptography papers in its formal-math repository, including work titled around quasi-polynomial quantum algorithms for integral and module lattices. The Cryptography Incident Review Group issued an assessment the same day: Anthropic's most prominent claim is a quantum, quasi-polynomial-time algorithm for certain structured module-lattice problems, including some versions of Ring-LWE and Module-LWE. CIRG wrote that, applied to current NIST standards ML-KEM and ML-DSA, the attack needs vastly more computation than the best previously known attacks, that the scale is \"galactic,\" and that it requires large-scale quantum computation. CIRG also said Anthropic reported no improvement in classical attacks on mainstream lattice systems, or in quantum attacks on unstructured lattices, and recommended continuing the post-quantum transition rather than delaying it. Separately, CoinDesk quoted researchers including Nadim Kobeissi as saying the work does not threaten Bitcoin or Ethereum as they are deployed today, because those chains use elliptic-curve signatures rather than these lattice systems. CoinDesk also reported Kobeissi's view that the findings appeared to have been discovered by prompting Claude; that characterization is attributed to him and was not independently verified here. This case is not the same as Anthropic's July 28, 2026 blog on HAWK and reduced-round AES.",
+    "summary_zh": "2026 年 11 月 30 日，Anthropic 在 formal-math 仓库发布了格密码相关论文，其中包括针对整数格与模格的拟多项式时间量子算法。密码事件评议组（CIRG）当天评估称，最受关注的结果是针对某些结构化模格问题（包括部分 Ring-LWE 与 Module-LWE）的量子拟多项式时间算法；若用于现行 NIST 标准 ML-KEM 和 ML-DSA，所需算力远高于已知最优攻击，规模被形容为「星系级」，并且依赖大规模量子计算。CIRG 还写到，Anthropic 表示未改进对主流格体制的经典攻击，也未改进对无结构格的量子攻击，并建议继续推进后量子迁移，而不是推迟。另据 CoinDesk 引述，包括 Nadim Kobeissi 在内的研究人士认为，该结果不会威胁比特币和以太坊的现行部署，因为这两条链使用椭圆曲线签名，而不是这类格体制。CoinDesk 还转述 Kobeissi 的看法，称这些发现似乎是通过向 Claude 发提示得到的；这一说法出自其本人，此处未做独立核实。本条与 Anthropic 2026 年 7 月 28 日关于 HAWK 和缩轮 AES 的博客不是同一件事。",
+    "category": "security",
+    "type": "news",
+    "hook": "不要和 7 月 HAWK/AES 博客混写。论文在 anthropics/formal-math，可读评估以 CIRG 11 月 30 日声明为准。比特币不受影响的表述据 CoinDesk 引述，勿写成「AI 破解了加密」。Claude 发现路径仅是 Kobeissi 的说法，标来源。",
+    "tools": [
+      "Claude"
+    ],
+    "source_url": "https://cirg.org/statements/1/",
+    "source_platform": "CIRG",
+    "date": "2026-11",
+    "engagement": null,
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "slowmist-ai-driven-penetration-testing",
+    "title": "SlowMist launches AI-driven penetration testing for Web3 wallets and signing systems",
+    "title_zh": "慢雾推出面向 Web3 钱包与签名系统的 AI 驱动渗透测试服务",
+    "summary": "According to PANews on November 30, 2026, SlowMist launched an AI-driven penetration testing service that combines trained and orchestrated AI agents with professional security experts. The report says tests are run within an explicitly authorized scope, along automated, multi-path routes, and focus on critical Web3 assets including hot wallets, multisig wallets, MPC wallets, private keys, mnemonic phrases and signing systems. PANews wrote that the service includes customizable agents, a local cyber model intended to keep test data controllable, a multi-year Web3 attack-and-defense knowledge base, and evaluation of AI-agent behavior, and that testing time can shrink from weeks to hours or days, with expert review. This is a vendor service launch, not an incident.",
+    "summary_zh": "据 PANews 2026 年 11 月 30 日报道，慢雾推出 AI 驱动渗透测试服务，由经过训练和编排的 AI 智能体与安全专家配合，在明确授权范围内做自动化、多路径测试，重点覆盖热钱包、多签钱包、MPC 钱包、私钥、助记词和签名系统等 Web3 核心资产。报道称，服务包括可定制智能体、用于控制测试数据的本地安全大模型、多年 Web3 攻防知识库，以及对 AI 智能体行为的检测评估，测试周期可从数周缩短到数小时至数天，并由专家复核。这是厂商发布新服务，不是安全事故。",
+    "category": "security",
+    "type": "news",
+    "hook": "厂商服务发布，不是事故。强调「授权范围内」。来源用可打开的 PANews 快讯；SlowMist Medium 原文 webFetch 可读，但匿名 curl 返回 403，故不作为 source_url。",
+    "tools": [
+      "SlowMist"
+    ],
+    "source_url": "https://www.panews.io/articles/01a22a8e-0afa-70fc-97a5-fb5738ce739e",
+    "source_platform": "PANews",
+    "date": "2026-11",
+    "engagement": null,
+    "vendor": true,
     "tier": "base",
     "needs_translation": false
   }
