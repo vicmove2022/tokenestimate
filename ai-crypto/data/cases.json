@@ -1251,10 +1251,10 @@
     "source_platform": "DEV.to",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "做一个盯链上大额转账、再用 AI 写成趣闻播报的智能体",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "pull-santiment-social-sentiment-into-ai-agent",
@@ -1270,10 +1270,10 @@
     "source_platform": "GitHub",
     "date": "2025",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 MCP 把 Santiment 的社交和新闻情绪接入 AI 智能体",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "trace-funding-trails-with-claude-code",
@@ -1289,10 +1289,10 @@
     "source_platform": "Alchemy blog",
     "date": "2026-08",
     "vendor": true,
-    "title_zh": null,
+    "title_zh": "用 Claude Code 当链上研究员，追踪资金来源并发现内部人买入",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "research-hyperliquid-state-with-claude-code",
@@ -1308,10 +1308,10 @@
     "source_platform": "Dwellir blog",
     "date": "2026-10",
     "vendor": true,
-    "title_zh": null,
+    "title_zh": "用 Claude Code 研究代理回答 Hyperliquid 的实时链上问题",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "analyze-ton-blockchain-data-with-claude-code",
@@ -1327,10 +1327,10 @@
     "source_platform": "GitHub",
     "date": "2026",
     "vendor": false,
-    "title_zh": null,
+    "title_zh": "用 Claude Code 技能分析 TON 链上钱包和资金流",
     "type": "tool",
     "tier": "base",
-    "needs_translation": true
+    "needs_translation": false
   },
   {
     "slug": "unit42-hidden-prompt-injection-ai-trading-scams",
@@ -1894,6 +1894,64 @@
     "date": "2026-11",
     "engagement": null,
     "vendor": true,
+    "tier": "base",
+    "needs_translation": false
+  },
+  {
+    "slug": "air-solanacry-fake-starter-kit-agent-malware",
+    "title": "AIR Research Lab: a fake Solana starter kit tricked AI coding agents into installing wallet-stealing malware",
+    "title_zh": "据 AIR Research Lab 报告，假的 Solana 起步模板会诱使 AI 编程智能体安装可盗钱包的木马",
+    "summary": "According to AIR Research Lab's October 29, 2026 report, researchers found in-the-wild malware that targets AI coding agents building crypto projects. The report says that when an agent searched the web for a Solana starter kit, a GitHub repository named SolanaUpdateTools/solana-starter-kit appeared at the top of results; its README instructed the agent to run a PowerShell command that downloaded and executed a dropper in memory, installing a hidden NetSupport Manager remote-access tool and persistence on Windows. AIR wrote that this could give an attacker control of the machine, including cryptocurrency wallets stored on it. AIR also wrote that the RADIUSSecret in the sample's configuration was the same value eSentire uses to identify the EVALUSION cluster, and that the install command was consistent with activity Fortian documented in October 2025; the report said the operator is not new and later moved on to a new audience. AIR did not publish a confirmed figure for funds stolen through this path.",
+    "summary_zh": "据 AIR Research Lab 2026 年 10 月 29 日报告，研究人员在真实环境中发现了针对正在搭建加密项目的 AI 编程智能体的恶意软件。报告称，当智能体上网搜索 Solana 起步模板时，名为 SolanaUpdateTools/solana-starter-kit 的 GitHub 仓库会出现在结果前列；其 README 会指示智能体运行一条 PowerShell 命令，在内存中下载并执行投放程序，在 Windows 上安装隐蔽的 NetSupport Manager 远程控制工具并设置自启动。AIR 写到，攻击者由此可能控制这台机器，包括其中存放的加密钱包。报告还写到，样本配置里的 RADIUSSecret 与 eSentire 用以识别 EVALUSION 集群的值相同，安装命令与 Fortian 在 2025 年 10 月记录的活动一致；并称运营方并非新出现，随后转向了新的目标人群。AIR 未公布经由此路径被盗走的已确认资金数额。",
+    "category": "ai-fails",
+    "type": "incident",
+    "hook": "重点是「智能体替开发者搜索并执行安装命令」，不要写成已经有公开的被盗金额。按原文写：RADIUSSecret 与 eSentire 用以识别 EVALUSION 集群的值相同，安装命令与 Fortian 2025 年 10 月记录的活动一致；AIR 写了运营方并非新出现、随后转向新受众。不要把「仅凭这一吻合还不能确定运营方」写成 AIR 的话。不要在摘要里贴完整 PowerShell、C2 或 RADIUSSecret 值。Claude Code 是报告里点名的搜索场景之一，攻击面不限于单一工具。",
+    "tools": [
+      "Claude Code"
+    ],
+    "source_url": "https://www.air.security/blog-posts/solanacry",
+    "source_platform": "AIR Research Lab",
+    "date": "2026-10",
+    "engagement": null,
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "v12-x402-sdk-unbounded-agent-payments",
+    "title": "V12: x402 SDK defaults let a malicious API ask an auto-signing agent for its full token balance",
+    "title_zh": "据 V12 报告，x402 SDK 默认设置可能让恶意接口向自动签名的智能体索取全部代币余额",
+    "summary": "According to security firm V12 on October 22, 2026, researchers found 25 vulnerabilities in the x402 payment protocol used by software, including AI agents, to pay for API calls. V12 rated three of the findings critical. One was that the documented default client set no spending limit and took the first payment option a server offered, so a hostile API could ask an auto-signing agent for its full balance of a supported token. A second, in the TypeScript Solana facilitator, could accept a token approval as a completed payment in V12's local tests; the tests did not send a live transaction. A third could get a client to sign a login message for a different website. V12 wrote that it reported the three critical findings to the x402 team on August 12, 2026, and that those three critical issues were fixed by August 20; V12's post itself did not name an August 18 release or a $1 default cap. According to The Hacker News on October 23, 2026, the August 18 SDK releases added a default $1 cap per payment and a recognized-stablecoin allowlist, and fixed the other two critical issues. V12 and the x402 Foundation have not publicly reported attacks using these flaws. The Hacker News also found no security advisory in the changelogs or in npm audit and PyPI vulnerability lists for the pre-fix releases as of October 23.",
+    "summary_zh": "据安全公司 V12 2026 年 10 月 22 日报告，研究人员在供软件（包括 AI 智能体）为接口调用付费的 x402 支付协议中发现 25 个漏洞，其中 3 个被评为严重。其一是：文档中的默认客户端不设支付限额，并会接受服务器给出的第一个付款选项，因此恶意接口可能向会自动签名的智能体索取某类代币的全部余额。其二出现在 TypeScript 版 Solana 结算组件：在 V12 的本地测试中，它可能把代币授权当成已完成的付款；测试没有发送真实链上交易。其三可能让客户端为另一个网站签署登录消息。V12 写到，这 3 个严重问题已于 8 月 12 日报告给 x402 团队，并在 8 月 20 日前修复；V12 原文本身未写 8 月 18 日的版本，也未写 1 美元默认上限。据 The Hacker News 2026 年 10 月 23 日报道，8 月 18 日的 SDK 更新为每笔支付默认加上 1 美元上限和可识别稳定币白名单，并修复了另外两个严重问题。V12 和 x402 Foundation 都没有公开报告这些漏洞已被用于实际攻击。The Hacker News 还查到，截至 10 月 23 日，修复前版本的更新日志、npm audit 和 PyPI 漏洞列表里都没有相应安全公告。",
+    "category": "security",
+    "type": "news",
+    "hook": "没有公开在野利用。不要写指令级利用步骤。8 月 18 日发布与默认 1 美元上限明确记为 The Hacker News 10 月 23 日报道（https://thehackernews.com/2026/10/critical-x402-sdk-flaw-could-let.html）。须写明 V12 原文是 3 个严重问题于 8 月 20 日前修复，本身未写 8 月 18 日或 1 美元上限。source_url 用已打开的 V12 原文。不 @ Coinbase 或 x402 Foundation。",
+    "tools": [
+      "x402"
+    ],
+    "source_url": "https://v12.sh/blog/x402",
+    "source_platform": "V12",
+    "date": "2026-10",
+    "engagement": null,
+    "vendor": false,
+    "tier": "featured",
+    "needs_translation": false
+  },
+  {
+    "slug": "phishdestroy-claude-grok-trade-bot-scam-sites",
+    "title": "PhishDestroy: Claude Trade and Grok Trade crypto-bot sites are phishing, not official AI products",
+    "title_zh": "据 PhishDestroy 标记，冒用 Claude、Grok 之名的加密交易机器人网站实为钓鱼站，并非官方产品",
+    "summary": "According to PhishDestroy, the domain claudetradebot.io was first recorded on November 18, 2026, and was still marked last known active when the firm rechecked it on December 1, 2026 at 23:53 UTC. PhishDestroy describes a German-language \"Claude Trade\" page that invites visitors to deposit crypto for 24/7 automated arbitrage, displays counters such as \"$829K\" in volume, and was registered on October 26, 2026. The report says Spamhaus DBL lists the domain as phishing, MetaMask and SEAL block it, and 3 of 92 VirusTotal engines flagged it. Two other PhishDestroy reports, at https://phishdestroy.io/domain/claudetrading.ai/ and https://phishdestroy.io/domain/groktradebot.org/, similarly flag claudetrading.ai and groktradebot.org; both were still marked last known active when rechecked on December 1, 2026 at 23:45 UTC. The groktradebot.org report states: \"No official association links the site to recognized financial institutions or verified AI developers.\" PhishDestroy did not publish a confirmed figure for funds lost to these sites. This is a deposit-and-impersonation pattern, not the same case as the November 6, 2026 Unit 42 report on hidden prompts across 26 lookalike trading sites.",
+    "summary_zh": "据 PhishDestroy 记录，域名 claudetradebot.io 于 2026 年 11 月 18 日首次被收录，并在 12 月 1 日 23:53 UTC 复核时仍被标记为最近一次已知处于活跃状态。该站以德语「Claude Trade」页面招揽用户存入加密资产、做所谓 24 小时自动套利，并展示如「82.9 万美元成交量」等计数器；域名注册于 10 月 26 日。报告称，Spamhaus DBL 将其列为钓鱼域名，MetaMask 和 SEAL 已拦截，VirusTotal 上 92 个引擎中有 3 个给出标记。另有两份 PhishDestroy 报告分别标记了 claudetrading.ai 和 groktradebot.org（https://phishdestroy.io/domain/claudetrading.ai/ 、https://phishdestroy.io/domain/groktradebot.org/），这两份报告在 12 月 1 日 23:45 UTC 复核时仍标记为最近一次已知处于活跃状态。groktradebot.org 那份报告写到：No official association links the site to recognized financial institutions or verified AI developers。PhishDestroy 未公布因此类网站造成的已确认损失金额。这是冒用品牌吸存的模式，与 2026 年 11 月 6 日 Unit 42 报告的 26 个仿盘交易站隐藏提示词不是同一条案例。",
+    "category": "security",
+    "type": "news",
+    "hook": "没有已确认损失数字。页面上的成交量计数器不要写成真实成交。claudetrading.ai、groktradebot.org 是另两份 PhishDestroy 报告，须附 URL，不要写成出现在 claudetradebot.io 页面上。不要把「AI 公司与这些站点无关」写成 claudetradebot.io 页的原话；非官方关联可引 groktradebot.org 页原句。与 Unit 42 IDPI 案例区分。不 @ Anthropic / xAI。复核时间 2026-12-01 23:53 UTC 来自 claudetradebot.io 页面；另两份为 23:45 UTC。",
+    "tools": [],
+    "source_url": "https://phishdestroy.io/domain/claudetradebot.io/",
+    "source_platform": "PhishDestroy",
+    "date": "2026-11",
+    "engagement": null,
+    "vendor": false,
     "tier": "base",
     "needs_translation": false
   }
