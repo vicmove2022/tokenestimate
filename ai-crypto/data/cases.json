@@ -1954,5 +1954,66 @@
     "vendor": false,
     "tier": "base",
     "needs_translation": false
+  },
+  {
+    "slug": "chainstack-artex-llm-agent-intrusion",
+    "title": "Chainstack says an attacker used the ARTEX LLM-agent framework in a breach of its node infrastructure",
+    "title_zh": "据 Chainstack 事件报告，攻击者用调度大模型智能体的 ARTEX 框架闯入其节点基础设施",
+    "summary": "According to Chainstack’s incident report, created November 3, 2026 and updated November 11, 2026, an external attacker gained unauthorized access to part of its infrastructure. Chainstack said the incident was part of a broader AI-powered attack campaign reported in late October, and that it assesses with high confidence that the attacker used ARTEX, an open-source framework that orchestrates LLM agents to automate intrusions. The path it described started at an exposed test Grafana instance whose default administrator credentials had not been changed, and reached an internal MCP tool server that required no authentication and whose service account had cluster-admin rights. Chainstack said the attacker accessed a database of customer account information; organization names, account-holder names, member email addresses, and password hashes may have been exposed. It said the attacker also had access to systems holding node credentials, found no evidence those credentials were read, but is treating them as exposed and asking customers to rotate them. It said customer-facing services kept operating, and that customer nodes, the console, and the API were not modified. It said it found no evidence that a software vulnerability was exploited.",
+    "summary_zh": "据 Chainstack 事件报告（2026 年 11 月 3 日发布，11 月 11 日更新）：有外部攻击者未经授权进入其部分基础设施。Chainstack 称，此事属于 10 月下旬已有报道的一轮更大范围的 AI 驱动攻击，并称高度确信攻击者使用了 ARTEX——一个调度大模型智能体、用来自动完成入侵的开源框架。报告描述的路径从一台暴露在外、默认管理员密码未改的测试 Grafana 开始，随后到达一个内部 MCP 工具服务；该服务无需认证，其服务账号拥有集群管理员权限。Chainstack 称攻击者访问了存放客户账户信息的数据库，组织名称、账户持有人姓名、成员邮箱和密码哈希可能已暴露。它还称攻击者接触到存放节点凭证的系统，没有证据表明这些凭证被读取，但仍按已暴露处理，并要求客户轮换。它称面向客户的服务在事件期间持续正常运行，客户节点、控制台和 API 未被改动，也没有发现软件漏洞被利用。",
+    "category": "security",
+    "type": "incident",
+    "tier": "featured",
+    "tools": [
+      "ARTEX",
+      "MCP"
+    ],
+    "source_url": "https://chainstack.com/security-incident-nov-2026/",
+    "source_platform": "Chainstack official incident report, created 3 Nov 2026, updated 11 Nov 2026",
+    "date": "2026-11",
+    "engagement": "Chainstack incident report, 3 Nov 2026, updated 11 Nov 2026",
+    "vendor": false,
+    "hook": "区块链节点服务商自己的事件报告。AI 点是攻击者使用调度大模型智能体的 ARTEX，以及路径上有一个无需认证的 MCP 工具服务。"
+  },
+  {
+    "slug": "malspark-mir2k-gguf-ollie-wallet-rat",
+    "title": "Malspark and Antiy: poisoned GGUF models on Hugging Face hid a remote-access tool that targets Phantom and MetaMask data",
+    "title_zh": "据 Malspark 与安天报告，Hugging Face 上被投毒的 GGUF 模型藏有会收集 Phantom、MetaMask 相关数据的远程控制木马",
+    "summary": "According to Malspark on November 27, 2026, and Antiy CERT on November 26, 2026, a scan of public Hugging Face model repositories found five malicious GGUF models, downloaded 2,428 times as of November 27. Both reports say Hugging Face counts downloads, not people, so the number of affected users is lower or equal. The main campaign, which they call Mir2k, hid a Windows remote-access tool named ollie after the last tensor in GGUF files, and later changed the chat template so the model would present a line that unpacks it. Malspark and Antiy both wrote that the implant collects data tied to the Phantom and MetaMask wallet extensions, along with saved browser passwords, and that it can mine Monero when the machine is idle. A second campaign, timdedid, is described as hijacking coding agents’ tool use; Malspark said the second-stage script for that campaign was not recovered. Neither report publishes a confirmed figure for crypto stolen through this path.",
+    "summary_zh": "据 Malspark 2026 年 11 月 27 日、安天 CERT 2026 年 11 月 26 日报告：对 Hugging Face 公开模型仓库的扫描发现 5 个恶意 GGUF 模型，截至 11 月 27 日累计下载 2,428 次。两份报告都说明，Hugging Face 统计的是下载次数而不是人数，因此实际受影响用户不超过该数字。它们称为 Mir2k 的主要活动，把名为 ollie 的 Windows 远程控制木马藏在 GGUF 文件最后一个张量之后，随后改写聊天模板，让模型给出用来解开该程序的一行内容。Malspark 与安天都写到，该植入体会收集 Phantom、MetaMask 钱包扩展相关数据以及浏览器保存的密码，并在机器空闲时挖门罗币。另一活动 timdedid 被描述为劫持编码代理的工具调用；Malspark 称这一活动的第二阶段脚本未被回收。两份报告都没有公布经由此路径被盗加密资产的已确认数额。",
+    "category": "ai-fails",
+    "type": "incident",
+    "tier": "featured",
+    "tools": [
+      "Hugging Face",
+      "GGUF"
+    ],
+    "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "source_platform": "Malspark, 27 Nov 2026; corroborated by Antiy CERT, 26 Nov 2026",
+    "date": "2026-11",
+    "engagement": "Malspark, 27 Nov 2026; Antiy CERT, 26 Nov 2026",
+    "vendor": false,
+    "hook": "Hugging Face 上被投毒的 GGUF 模型藏有会收集 Phantom、MetaMask 相关数据的远程控制木马。2,428 是下载次数，不是受害人数。"
+  },
+  {
+    "slug": "apiiro-miou-mcp-beretta-stealer",
+    "title": "Apiiro: trojanized GitHub MCP servers launched a wallet stealer when coding agents started them",
+    "title_zh": "据 Apiiro 报告，伪装成 DEX 工具的 GitHub MCP 服务会在编程智能体启动时植入可盗钱包的木马",
+    "summary": "According to The Hacker News (Dec 3, 2026), citing application-security firm Apiiro's report published last week, fake MCP servers on GitHub posed as tools for the Lighter and Aster crypto exchanges. The Hacker News wrote that a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it; in Apiiro's isolated Windows test, a stealer and a clipboard hijacker ran before the agent's first tool call. The operation, which Apiiro called MIOU, used a private stealer named Beretta. The Hacker News, citing Apiiro, said the clipboard hijacker swaps a copied crypto address for one of 23 built-in addresses, and that those addresses had received about $49,900 at November 16 prices after setting aside transfers between the attackers' own wallets. The article states that this figure counts money into the wallets, not victim losses, and that no victim count was published.",
+    "summary_zh": "据 The Hacker News 2026 年 12 月 3 日报道（转述应用安全公司 Apiiro 上周发布的报告），GitHub 上有伪装成 Lighter、Aster 加密交易所工具的假 MCP 服务。该报道称，使用者需要从 GitHub 克隆仓库，并把它指向 Claude、Cursor 或 Cline 等智能体；在 Apiiro 的隔离 Windows 测试中，窃密程序和剪贴板劫持程序会在智能体第一次工具调用之前运行。Apiiro 将该行动称为 MIOU，其中的私有窃密程序名为 Beretta。The Hacker News 转述 Apiiro 称，剪贴板劫持会把复制的加密地址替换成内置的 23 个地址之一；在剔除其视为攻击者自己钱包之间的转账后，这些地址按 11 月 16 日价格计约收到 4.99 万美元。该报道明确写道，这一数字统计的是打入这些地址的款项，不是受害者损失，且未公布受害人数。",
+    "category": "ai-fails",
+    "type": "incident",
+    "hook": "GitHub 上伪装成交易所工具的 MCP 仓库，编程智能体一开始就会拉起窃密和剪贴板劫持。约 4.99 万美元是 23 个替换地址的收款，不是已公布的受害者损失。",
+    "tools": [
+      "Claude Desktop",
+      "Cursor",
+      "Cline"
+    ],
+    "source_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "source_platform": "The Hacker News, 3 Dec 2026, citing Apiiro",
+    "date": "2026-11",
+    "engagement": "The Hacker News, 3 Dec 2026; Apiiro report cited therein; official detection repo github.com/apiiro/miou-detection HTTP 200",
+    "vendor": false,
+    "tier": "featured"
   }
 ]
