@@ -8,8 +8,8 @@
 
 ## What this section is
 
-- A dated, source-linked case library. As of 2026-11-30 the live library has 96 cases. Every published case is supposed to include a working source URL.
-- Languages: English and Chinese titles and short summaries. Chinese is rewritten for meaning, not a word-for-word gloss. A small number of older tool entries still lack a Chinese title.
+- A dated, source-linked case library. As of 2026-12-05 the live library has 102 cases. Every published case is supposed to include a working source URL.
+- Languages: English and Chinese titles and short summaries. Chinese is rewritten for meaning, not a word-for-word gloss. Published cases now all have Chinese titles (zero missing).
 - Case types: incident, news, firsthand, tool. Categories: ai-fails, agent-news, security, tax, and sentiment.
 - Individual cases are currently reached as hash URLs on the home page, for example https://tokenestimate.com/ai-crypto/#u/SLUG
 - The library is free to read. Advertising, if any, is limited to labeled ad slots (Sponsored / 赞助). Sponsorship does not buy inclusion, ranking, or favorable wording.
@@ -38,4 +38,4 @@
 - Parent site: https://tokenestimate.com/
 - Privacy policy (parent site): https://tokenestimate.com/privacy.html
 
-*Last updated: 2026-11-30. Canonical URL: https://tokenestimate.com/ai-crypto/llms.txt*
+*Last updated: 2026-12-05. Canonical URL: https://tokenestimate.com/ai-crypto/llms.txt*
