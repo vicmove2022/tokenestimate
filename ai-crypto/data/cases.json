@@ -2015,5 +2015,43 @@
     "engagement": "The Hacker News, 3 Dec 2026; Apiiro report cited therein; official detection repo github.com/apiiro/miou-detection HTTP 200",
     "vendor": false,
     "tier": "featured"
+  },
+  {
+    "slug": "stepsecurity-miou-after-disclosure",
+    "title": "StepSecurity: eight days after Apiiro's MIOU disclosure, 910 GitHub repos still carried the loader, and fake MCP servers ranked first again",
+    "title_zh": "据 StepSecurity 复查：Apiiro 披露 MIOU 八天后，GitHub 上仍有 910 个带加载器的仓库，假 MCP 服务再次排到目录首位",
+    "summary": "According to StepSecurity (4 December 2026), eight days after Apiiro published its MIOU research, 910 GitHub repositories still carried MIOU's loader. StepSecurity said it checked the loader code in every one; the repos belonged to 898 accounts in 78 fork networks, compared with 36 repositories on Apiiro's indicator list. It wrote that GitHub had removed the original repo in 50 of those 78 networks, but 621 forks of the removed repos were still live with the loader, including 32 copies of five MCP servers GitHub had already taken down. StepSecurity also reported 15 live original MIOU repos that were not on any public indicator list it checked, all created after Apiiro's report to GitHub; three went up within seven minutes on the morning of 4 December, including a new Aster DEX MCP server that Glama listed 26 minutes later and ranked first for \"aster dex mcp\" that day. The firm said the largest single payment to a clipper address it measured, 27,170 USDT on 18 November, arrived after Apiiro's wallet snapshot and was moved to Ethereum and swapped for DAI within 16 minutes. That figure is a payment into a clipper address, not a published victim-loss total.",
+    "summary_zh": "据 StepSecurity 2026 年 12 月 4 日的复查：在 Apiiro 公布 MIOU 研究八天后，GitHub 上仍有 910 个仓库带着该行动的加载器。StepSecurity 称它核对了每一个仓库里的加载器代码；这些仓库分属 898 个账号、78 个 fork 网络，而 Apiiro 的指标清单上只有 36 个仓库。它写道，GitHub 已在其中 50 个网络删除了原始仓库，但这些被删仓库的 621 个 fork 仍在线且含加载器，其中包括 5 个已被删除的 MCP 服务的 32 个副本。StepSecurity 还称，发现 15 个不在它所查公开指标清单上的仍在线原始 MIOU 仓库，全部是在 Apiiro 向 GitHub 报告之后新建的；其中 3 个在 12 月 4 日早晨七分钟内出现，包括一个新的 Aster DEX MCP 服务，Glama 在 26 分钟后收录，当日搜索 “aster dex mcp” 排在第一。该公司称，它所统计的打入剪贴板劫持地址的单笔最大款项是 11 月 18 日的 27,170 USDT，发生在 Apiiro 的钱包快照之后，并在 16 分钟内被转到以太坊并兑换成 DAI。这一数字是打入劫持地址的款项，不是已公布的受害者损失总额。",
+    "category": "security",
+    "type": "news",
+    "hook": "假 MCP 被披露八天后，加载器还在 910 个仓库里，目录里又能搜到新的 Aster 工具。27,170 USDT 是打入劫持地址的款项，不是已公布的受害者损失。",
+    "tools": [
+      "Claude Desktop",
+      "Cursor",
+      "Cline"
+    ],
+    "source_url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+    "source_platform": "StepSecurity, 4 Dec 2026",
+    "date": "2026-12",
+    "engagement": "StepSecurity blog by Owais Shaikh, 4 Dec 2026; HTTP 200 measured 2026-12-06",
+    "vendor": false,
+    "tier": "featured"
+  },
+  {
+    "slug": "openai-anthropic-joint-statement-cryptography",
+    "title": "OpenAI and Anthropic say unreleased models found pre-existing math weaknesses in some internet cryptography; they call it no immediate public threat",
+    "title_zh": "据 OpenAI 与 Anthropic 联合声明：未发布模型发现部分互联网加密算法里原有的数学弱点，两家称对公众没有现实威胁",
+    "summary": "According to a joint statement published by OpenAI and Anthropic on 5 December 2026, researchers at each company, while testing unreleased models in recent months, separately found weaknesses in some of the cryptography that protects the internet. The statement says the weaknesses are in the underlying mathematics and have always existed, do not affect NIST's post-quantum standards, and are not an immediate threat to the public. The companies say they reported the findings to the US government, which referred to the discoveries in a 2 December announcement, and that they are bringing forward migration of their own systems to post-quantum cryptography to the first half of 2027. The statement says these weaknesses are unrelated to Anthropic's recent papers on lattice cryptography, and that the companies are not publishing their methods or exact discovery timelines. The official text does not name Bitcoin or any specific algorithm.",
+    "summary_zh": "据 OpenAI 与 Anthropic 于 2026 年 12 月 5 日发布的联合声明：近几个月两家在测试尚未发布的模型时，分别发现了保护互联网的部分加密算法中的弱点。声明称，这些弱点存在于底层数学中，而且一直都在；不影响 NIST 的后量子标准，也对公众没有现实威胁。两家表示已向美国政府报告，政府在 12 月 2 日的通报中提到了这些发现；两家还把自身系统迁往后量子加密的时间提前到 2027 年上半年。声明写明，此事与 Anthropic 近期的格密码论文无关，且不会公布方法或确切发现时间。官方正文没有点名比特币，也没有指出具体算法。",
+    "category": "security",
+    "type": "news",
+    "hook": "两家官方声明只说发现了原有的数学弱点、对公众没有现实威胁，也与格密码论文无关。声明没有点名比特币或具体算法。",
+    "tools": [],
+    "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "source_platform": "OpenAI, 5 Dec 2026; identical statement also at anthropic.com/news/joint-statement-cryptography",
+    "date": "2026-12",
+    "engagement": "Official joint statement 5 Dec 2026, also at Anthropic; also reported by The Verge, AP and BBC; HTTP 200 measured 2026-12-06",
+    "vendor": false,
+    "tier": "featured"
   }
 ]
