@@ -2053,5 +2053,26 @@
     "engagement": "Official joint statement 5 Dec 2026, also at Anthropic; also reported by The Verge, AP and BBC; HTTP 200 measured 2026-12-06",
     "vendor": false,
     "tier": "featured"
+  },
+  {
+    "slug": "reuters-nsa-ai-cryptography-research-restrictions",
+    "title": "Reuters: NSA is weighing restrictions on AI cryptography research; sources say Google, OpenAI and Anthropic already paused such work",
+    "title_zh": "据路透社报道：美国国安局正考虑限制 AI 密码学研究；知情人士称谷歌、OpenAI 与 Anthropic 已应要求暂停相关工作",
+    "summary": "According to Reuters on 6 December 2026, citing two people familiar with the matter, the US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies. The potential rules, the sources said, include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry, steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, and a requirement that the NSA get a first look at any significant findings in AI-backed code-breaking work. The same sources said Alphabet's Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA; Google's work was effectively at a standstill from November, and Anthropic has been in a holding pattern since October, according to one of the sources. Reuters said it could not determine whether the proposals are envisioned as formal US government requirements, how they would be imposed, or which agency would ultimately police them. The NSA, OpenAI, Anthropic and Google did not immediately respond to Reuters' requests for comment. This write-up follows The Block's 6 December report of the Reuters story, checked against the Reuters wire text carried the same day by CNBC and Investing.com.",
+    "summary_zh": "据路透社 2026 年 12 月 6 日报道（援引两名知情人士）：美国国家安全局正考虑对人工智能公司的 AI 密码学研究实施大范围限制。知情人士称，可能的规则包括：对从事敏感密码学工作的 AI 从业者要求美国政府颁发的安全许可、限制商业 AI 用户寻找加密算法弱点的能力，以及要求国安局优先审看 AI 辅助破译中的重大发现。同一批知情人士称，谷歌、OpenAI 与 Anthropic 已应国安局要求暂停此类研究；其中称谷歌的相关研究从 11 月起基本停摆，Anthropic 自 10 月起处于搁置状态。路透社写明，尚不能确定这些提议是否会成为美国政府的正式规定、将如何实施、以及由哪个机构执行。国安局、OpenAI、Anthropic 与谷歌当时均未立即回应置评请求。以上据 The Block 12 月 6 日对路透报道的转述，并对照当日 CNBC 与 Investing.com 刊载的路透电核对。",
+    "category": "agent-news",
+    "type": "news",
+    "hook": "路透援引知情人士称限制尚在考虑、三家已暂停；路透写明还不能确定会否成为正式规定，四方当时未立即置评。",
+    "tools": [
+      "OpenAI",
+      "Anthropic",
+      "Google"
+    ],
+    "source_url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "source_platform": "The Block, 6 Dec 2026, citing Reuters (Raphael Satter); Reuters wire also carried by CNBC and Investing.com",
+    "date": "2026-12",
+    "engagement": "webFetch retrieved The Block, CNBC and Investing.com Reuters text on 2026-12-07 (Asia/Shanghai). Raw HTTP GET/HEAD to The Block, CNBC and Investing.com returned 403 (bot wall). Japan Times Reuters reprint HTTP 200, but the freely visible text only covers the opening paragraphs (restrictions being weighed, clearances, first look) and not the pause or no-comment lines.",
+    "vendor": false,
+    "tier": "featured"
   }
 ]
