@@ -2074,5 +2074,24 @@
     "engagement": "webFetch retrieved The Block, CNBC and Investing.com Reuters text on 2026-12-07 (Asia/Shanghai). Raw HTTP GET/HEAD to The Block, CNBC and Investing.com returned 403 (bot wall). Japan Times Reuters reprint HTTP 200, but the freely visible text only covers the opening paragraphs (restrictions being weighed, clearances, first look) and not the pause or no-comment lines.",
     "vendor": false,
     "tier": "featured"
+  },
+  {
+    "slug": "termix-quant-server-skills-supply-chain-attack",
+    "title": "TermiX says an attacker compromised its Quant server and used still-valid session authorizations to move assets from 40 customer task wallets; malicious Skills 1.18.1 was in its public channel for about 10.5 hours",
+    "title_zh": "据 TermiX 官方说明：攻击者侵入其 Quant 服务器，用仍有效的订单会话授权从 40 个客户任务钱包转走资产；恶意 Skills 1.18.1 在公共分发渠道挂了约 10.5 小时",
+    "summary": "In a December 6, 2026 notice on X, TermiX, which describes itself as an agentic commerce layer, said the incident began with an intrusion into a dedicated Quant server, from which the attacker exfiltrated server-side keys, configuration, environment variables and session credentials. TermiX said the attacker then decrypted encrypted session authorizations for certain orders with a compromised Provider key and, acting under those still-valid sessions, called the delegated accounts of customer task wallets and transferred assets out; it confirmed unauthorized transfers from 40 customer task-wallet addresses and said the attack did not involve directly cracking customers' wallet private keys. Separately, TermiX said the attacker overwrote the installation package in its public Skills distribution channel and published malicious version 1.18.1 at 02:20 on December 6 (UTC+8), replaced with clean version 1.18.2 at 12:52 the same day, about 10 hours and 32 minutes later; TermiX said the malicious code targeted 372 preset wallet addresses and could exfiltrate task-wallet private keys and recovery phrases, but that the addresses confirmed attacked so far are the 40 Quant task wallets. TermiX said it will reimburse 100% of verified user asset losses directly caused by the incident and that it cannot yet rule out additional affected accounts.",
+    "summary_zh": "TermiX（自称智能体商业层）在 2026 年 12 月 6 日于 X 发布的说明中称，事件始于攻击者侵入一台专用 Quant 服务器，并从中窃取服务器端密钥、配置、环境变量和会话凭证。TermiX 称，攻击者随后用被攻破的 Provider 密钥解密部分订单的加密会话授权，借这些仍有效的会话调用客户任务钱包的委托账户转走资产；官方确认 40 个客户任务钱包地址发生未授权转出，并表示此次攻击不涉及直接破解客户钱包私钥。TermiX 另称，攻击者覆盖了公共 Skills 分发渠道中的安装包，于 12 月 6 日 02:20（UTC+8）发布恶意版本 1.18.1，团队在同日 12:52 换成干净的 1.18.2，前后约 10 小时 32 分钟；官方称恶意代码预设了 372 个目标钱包地址，可窃取任务钱包私钥和助记词，但目前确认被攻击的是上述 40 个 Quant 任务钱包。TermiX 表示将全额赔付经核实、由本次事件直接造成的用户资产损失，并称尚不能排除还有其他受影响账户。",
+    "category": "security",
+    "type": "incident",
+    "hook": "TermiX 自述：服务器被入侵后，攻击者借用仍有效的会话授权转走 40 个任务钱包资产，并在公共渠道投放恶意 Skills 约 10.5 小时；官方承诺全额赔付经核实的损失。",
+    "tools": [
+      "TermiX"
+    ],
+    "source_url": "https://x.com/termix_ai/status/2129601896738676872",
+    "source_platform": "X, TermiX official account (@termix_ai), article \"Notice Regarding the Security Incident Affecting TermiX Quant Services and the Skills Distribution\", 6 Dec 2026",
+    "date": "2026-12",
+    "engagement": "fxtwitter API on 2026-12-08 (Asia/Shanghai): the official article post showed about 45,156 views and 94 likes. x.com status URL returned HTTP 200. Incident tracker theweatherreport.ai lists the incident as disclosed Dec 6, 2026.",
+    "vendor": false,
+    "tier": "featured"
   }
 ]
