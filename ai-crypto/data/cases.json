@@ -2093,5 +2093,43 @@
     "engagement": "fxtwitter API on 2026-12-08 (Asia/Shanghai): the official article post showed about 45,156 views and 94 likes. x.com status URL returned HTTP 200. Incident tracker theweatherreport.ai lists the incident as disclosed Dec 6, 2026.",
     "vendor": false,
     "tier": "featured"
+  },
+  {
+    "slug": "microsoft-clickfix-opencode-crypto-users",
+    "title": "Microsoft Threat Intelligence says a ClickFix campaign aimed at crypto users installs a malicious \"PDF Viewer\" extension and runs the OpenCode AI coding agent on attacker-controlled prompts",
+    "title_zh": "据微软威胁情报：一场针对加密用户的 ClickFix 活动会装上恶意「PDF Viewer」扩展，并让 OpenCode 这个 AI 编程助手按攻击者的提示在本机执行任务",
+    "summary": "On December 8, 2026, Microsoft Threat Intelligence said it identified a ClickFix campaign targeting cryptocurrency users. According to Microsoft, a compromised site serves a fake reCAPTCHA that tells visitors looking for cryptocurrency prices to open the Windows Run dialog and paste a PowerShell command; the command installs a malicious browser extension disguised as a PDF Viewer, which Microsoft said can collect browser cookies, take screenshots and inject attacker-supplied JavaScript, and it also sets up a task runner that launches OpenCode, a legitimate AI coding agent, with prompts fetched from attacker infrastructure or a repository fallback. Microsoft said the analyzed fallback prompt tells the agent to collect system information and Chrome and Edge cookie databases, zip them and upload them, and that an hourly scheduled task refreshes both components. Microsoft also described a separate retained repository prompt that asks for cryptocurrency-wallet files, seed phrases and private keys, and said its use was not observed in the analyzed Windows campaign; the blog does not report a confirmed theft total.",
+    "summary_zh": "2026 年 12 月 8 日，微软威胁情报称发现一场针对加密货币用户的 ClickFix 活动。据微软描述，被入侵的网站会弹出仿冒的 reCAPTCHA，让来看加密货币价格的访客打开 Windows 运行框、粘贴一条 PowerShell 命令；这条命令会装上一个伪装成「PDF Viewer」的恶意浏览器扩展，微软称该扩展可收集浏览器 cookie、截屏并注入攻击者提供的脚本，同时还会布置一个任务运行器，启动合法的 AI 编程助手 OpenCode，并给它加载来自攻击者服务器或代码仓库备用文件的提示词。微软称，已分析的备用提示词要求这个助手收集系统信息和 Chrome、Edge 的 cookie 数据库，打包后上传；另有一个每小时运行的计划任务负责刷新这两部分。微软还提到代码仓库里另存着一份提示词，要求收集加密钱包文件、助记词和私钥，但写明在已分析的 Windows 活动中没有观察到这份提示词被使用；这篇博客没有给出已确认的被盗金额。",
+    "category": "security",
+    "type": "incident",
+    "tier": "featured",
+    "hook": "据微软威胁情报：假验证码让加密用户自己粘贴命令，装上恶意扩展，并让 AI 编程助手 OpenCode 按攻击者提示在本机收集 cookie。钱包文件那份提示词，微软写明在已分析样本中未见使用。",
+    "tools": [
+      "OpenCode"
+    ],
+    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "source_platform": "Microsoft Security Blog, Microsoft Threat Intelligence, \"ClickFix campaign targets crypto users with AI coding agent\", 8 Dec 2026",
+    "date": "2026-12",
+    "engagement": "X public_metrics on 2026-12-09 about 08:18 Asia/Shanghai: Microsoft Threat Intelligence post https://x.com/MsftSecIntel/status/2130387826755752362 (2026-12-08 19:43:33Z = 12-09 03:43 BJT) showed 4,400 impressions, 31 likes, 8 replies. Microsoft blog URL returned HTTP 200.",
+    "vendor": false
+  },
+  {
+    "slug": "anthropic-claude-usage-policy-cryptanalysis",
+    "title": "Anthropic updates its Usage Policy to prohibit using Claude to develop new or improved methods to break widely used cryptography, including post-quantum replacements",
+    "title_zh": "据 Anthropic 说明：使用政策开始禁止用 Claude 开发新的或改进的方法去破解广泛使用的加密，后量子替代方案也在范围内",
+    "summary": "In a December 8, 2026 changelog post, Anthropic said it expanded its cyber safeguards and updated its Usage Policy to prevent new or improved ways to break widely used cryptography deployed in real-world systems. Anthropic said the policy prohibits using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on, and that the restrictions cover attacks on today's standard algorithms, their post-quantum replacements, and the design of secure communication protocols. It said the expanded safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, apply to all customers including those in its Cyber Verification Program, and are expected to affect less than 0.006% of sessions on Opus. Anthropic said the changes are not intended to restrict adding encryption to an app or finding bugs in cryptography code, but that the safeguards may block some non-violative work, including the design of new cryptography, and may flag permitted work by mistake.",
+    "summary_zh": "Anthropic 在 2026 年 12 月 8 日的更新说明中称，公司扩大了网络安全防护，并更新使用政策，目的是阻止有人借助 Claude 开发新的、或改进已有的方法，去破解现实系统里广泛使用的加密。据 Anthropic 说明，禁令还包括去解这些加密赖以成立的数学问题，范围覆盖当今标准算法、它们的后量子替代方案，以及安全通信协议的设计。官方称，新护栏已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 上线，适用于所有客户，包括加入网络安全验证计划的用户，预计影响不到 Opus 会话的 0.006%。Anthropic 表示，这些改动不是为了限制给应用加加密或查找加密代码里的漏洞，但也承认护栏可能拦住一些并不违规的工作，比如新加密方案的设计，并可能误伤被允许的研究。",
+    "category": "agent-news",
+    "type": "news",
+    "tier": "base",
+    "hook": "据 Anthropic 12 月 8 日说明：使用政策禁止用 Claude 开发破解广泛使用加密的新方法，后量子替代方案也在内；给应用加加密、修漏洞仍允许。",
+    "tools": [
+      "Claude"
+    ],
+    "source_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "source_platform": "Claude by Anthropic changelog, \"Updates to our Usage Policy and cyber safeguards for cryptanalysis\", 8 Dec 2026",
+    "date": "2026-12",
+    "engagement": "X public_metrics on 2026-12-09 about 08:18 Asia/Shanghai: @trtworld post https://x.com/trtworld/status/2130392102315958519 (2026-12-08 20:00:32Z) showed 2,916 impressions. Chinese post @QianRay_xiao https://x.com/QianRay_xiao/status/2130451774888898688 (2026-12-08 23:57:39Z = 12-09 07:57 BJT) showed 212 impressions, 3 likes, 5 replies. Official changelog URL returned HTTP 200.",
+    "vendor": false
   }
 ]
